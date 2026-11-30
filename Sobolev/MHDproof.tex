@@ -1,0 +1,377 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[margin=1in]{geometry}
+\begin{document}
+\allowdisplaybreaks
+\setlength{\jot}{0.6em}
+\small
+\section*{Tree Norm Proof (Complete)}
+\noindent Proof complete!
+\medskip
+\subsection*{Proof for term 1}
+\begin{align*}
+&\|u_1\partial^{(1,0,0)}v_1w_1\|_{L^{1}} \\
+&\lesssim \|u_1\|_{L^{4.714285714285714}}\|\partial^{(1,0,0)}v_1\|_{L^{1.8333333333333333}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (4.71429, 1.83333, 4.125))} \\
+&\lesssim \|u_1\|_{L^{4.714285714285714}}\|v_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_1\|_{L^{4.714285714285714}}\|v_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_1\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_1\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 2}
+\begin{align*}
+&\|u_2\partial^{(0,1,0)}v_1w_1\|_{L^{1}} \\
+&\lesssim \|u_2\|_{L^{3.3}}\|\partial^{(0,1,0)}v_1\|_{L^{1.9411764705882353}}\|w_1\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (3.3, 1.94118, 5.5))} \\
+&\lesssim \|u_2\|_{L^{3.3}}\|v_1\|_{W^{1,1.9411764705882353}}\|w_1\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_2\|_{L^{3.3}}\|v_1\|_{W^{1,1.9411764705882353}}\|w_1\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_2\|_{W^{1,1.5714285714285712}}\|v_1\|_{W^{1,1.9411764705882353}}\|w_1\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_2\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 3}
+\begin{align*}
+&\|u_3\partial^{(0,0,1)}v_1w_1\|_{L^{1}} \\
+&\lesssim \|u_3\|_{L^{4.714285714285714}}\|\partial^{(0,0,1)}v_1\|_{L^{1.736842105263158}}\|w_1\|_{L^{4.714285714285714}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (4.71429, 1.73684, 4.71429))} \\
+&\lesssim \|u_3\|_{L^{4.714285714285714}}\|v_1\|_{W^{1,1.736842105263158}}\|w_1\|_{L^{4.714285714285714}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_3\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}}\|w_1\|_{L^{4.714285714285714}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_3\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}}\|w_1\|_{W^{1,1.8333333333333333}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_3\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 4}
+\begin{align*}
+&\|u_1\partial^{(1,0,0)}v_2w_2\|_{L^{1}} \\
+&\lesssim \|u_1\|_{L^{5.5}}\|\partial^{(1,0,0)}v_2\|_{L^{1.65}}\|w_2\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (5.5, 1.65, 4.71429))} \\
+&\lesssim \|u_1\|_{L^{5.5}}\|v_2\|_{W^{1,1.65}}\|w_2\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_1\|_{L^{5.5}}\|v_2\|_{W^{1,1.65}}\|w_2\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_1\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.65}}\|w_2\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_1\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 5}
+\begin{align*}
+&\|u_2\partial^{(0,1,0)}v_2w_2\|_{L^{1}} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|\partial^{(0,1,0)}v_2\|_{L^{1.8333333333333333}}\|w_2\|_{L^{3.6666666666666674}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (5.5, 1.83333, 3.66667))} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|v_2\|_{W^{1,1.8333333333333333}}\|w_2\|_{L^{3.6666666666666674}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|v_2\|_{W^{1,1.8333333333333333}}\|w_2\|_{W^{1,1.65}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.8333333333333333}}\|w_2\|_{W^{1,1.65}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_2\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 6}
+\begin{align*}
+&\|u_3\partial^{(0,0,1)}v_2w_2\|_{L^{1}} \\
+&\lesssim \|u_3\|_{L^{4.714285714285714}}\|\partial^{(0,0,1)}v_2\|_{L^{1.9411764705882353}}\|w_2\|_{L^{3.666666666666668}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (4.71429, 1.94118, 3.66667))} \\
+&\lesssim \|u_3\|_{L^{4.714285714285714}}\|v_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{L^{3.666666666666668}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_3\|_{L^{4.714285714285714}}\|v_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.6500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_3\|_{W^{1,1.8333333333333333}}\|v_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.6500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_3\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 7}
+\begin{align*}
+&\|u_1\partial^{(1,0,0)}v_3w_3\|_{L^{1}} \\
+&\lesssim \|u_1\|_{L^{5.5}}\|\partial^{(1,0,0)}v_3\|_{L^{1.65}}\|w_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (5.5, 1.65, 4.71429))} \\
+&\lesssim \|u_1\|_{L^{5.5}}\|v_3\|_{W^{1,1.65}}\|w_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_1\|_{W^{1,1.9411764705882353}}\|v_3\|_{W^{1,1.65}}\|w_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_1\|_{W^{1,1.9411764705882353}}\|v_3\|_{W^{1,1.65}}\|w_3\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_1\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 8}
+\begin{align*}
+&\|u_2\partial^{(0,1,0)}v_3w_3\|_{L^{1}} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|\partial^{(0,1,0)}v_3\|_{L^{1.5714285714285714}}\|w_3\|_{L^{5.500000000000002}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (5.5, 1.57143, 5.5))} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|v_3\|_{W^{1,1.5714285714285714}}\|w_3\|_{L^{5.500000000000002}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_2\|_{L^{5.5}}\|v_3\|_{W^{1,1.5714285714285714}}\|w_3\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_2\|_{W^{1,1.9411764705882353}}\|v_3\|_{W^{1,1.5714285714285714}}\|w_3\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_2\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 9}
+\begin{align*}
+&\|u_3\partial^{(0,0,1)}v_3w_3\|_{L^{1}} \\
+&\lesssim \|u_3\|_{L^{3.3}}\|\partial^{(0,0,1)}v_3\|_{L^{1.9411764705882353}}\|w_3\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (3.3, 1.94118, 5.5))} \\
+&\lesssim \|u_3\|_{L^{3.3}}\|v_3\|_{W^{1,1.9411764705882353}}\|w_3\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|u_3\|_{W^{1,1.5714285714285712}}\|v_3\|_{W^{1,1.9411764705882353}}\|w_3\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|u_3\|_{W^{1,1.5714285714285712}}\|v_3\|_{W^{1,1.9411764705882353}}\|w_3\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|u_3\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 10}
+\begin{align*}
+&\|\partial^{(0,1,0)}C_1B_2w_1\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|\partial^{(0,1,0)}C_1\|_{L^{1.8333333333333333}}\|w_1\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 5.5, 3.66667))} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{W^{1,1.6500000000000006}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{H^{1}}\|C_1\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 11}
+\begin{align*}
+&\|\partial^{(0,0,1)}C_1B_3w_1\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|\partial^{(0,0,1)}C_1\|_{L^{1.8333333333333333}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 4.71429, 4.125))} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{W^{1,1.8333333333333333}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{W^{1,1.8333333333333333}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{H^{1}}\|C_1\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 12}
+\begin{align*}
+&\|\partial^{(1,0,0)}C_2B_1w_2\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|\partial^{(1,0,0)}C_2\|_{L^{1.9411764705882353}}\|w_2\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.66667, 4.71429))} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{H^{1}}\|C_2\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 13}
+\begin{align*}
+&\|\partial^{(0,0,1)}C_2B_3w_2\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|\partial^{(0,0,1)}C_2\|_{L^{1.65}}\|w_2\|_{L^{5.500000000000002}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.65, 4.71429, 5.5))} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|C_2\|_{W^{1,1.65}}\|w_2\|_{L^{5.500000000000002}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|C_2\|_{W^{1,1.65}}\|w_2\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{W^{1,1.8333333333333333}}\|C_2\|_{W^{1,1.65}}\|w_2\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{H^{1}}\|C_2\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 14}
+\begin{align*}
+&\|\partial^{(1,0,0)}C_3B_1w_3\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|\partial^{(1,0,0)}C_3\|_{L^{1.736842105263158}}\|w_3\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.73684, 5.5, 4.125))} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|C_3\|_{W^{1,1.736842105263158}}\|w_3\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|C_3\|_{W^{1,1.736842105263158}}\|w_3\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{W^{1,1.9411764705882353}}\|C_3\|_{W^{1,1.736842105263158}}\|w_3\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{H^{1}}\|C_3\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 15}
+\begin{align*}
+&\|\partial^{(0,1,0)}C_3B_2w_3\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|\partial^{(0,1,0)}C_3\|_{L^{1.8333333333333333}}\|w_3\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 4.71429, 4.125))} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|C_3\|_{W^{1,1.8333333333333333}}\|w_3\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{W^{1,1.8333333333333333}}\|C_3\|_{W^{1,1.8333333333333333}}\|w_3\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{W^{1,1.8333333333333333}}\|C_3\|_{W^{1,1.8333333333333333}}\|w_3\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{H^{1}}\|C_3\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 16}
+\begin{align*}
+&\|\partial^{(0,1,0)}D_1B_2v_1\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|\partial^{(0,1,0)}D_1\|_{L^{1.9411764705882353}}\|v_1\|_{L^{3.666666666666668}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 4.71429, 3.66667))} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_1\|_{L^{3.666666666666668}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{W^{1,1.8333333333333333}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_1\|_{L^{3.666666666666668}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{W^{1,1.8333333333333333}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_1\|_{W^{1,1.6500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{H^{1}}\|D_1\|_{H^{1}}\|v_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 17}
+\begin{align*}
+&\|\partial^{(0,0,1)}D_1B_3v_1\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|\partial^{(0,0,1)}D_1\|_{L^{1.8333333333333333}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 4.71429, 4.125))} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{L^{4.714285714285714}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{W^{1,1.8333333333333333}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{H^{1}}\|D_1\|_{H^{1}}\|v_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 18}
+\begin{align*}
+&\|\partial^{(1,0,0)}D_2B_1v_2\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{3.3}}\|\partial^{(1,0,0)}D_2\|_{L^{1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.3, 5.5))} \\
+&\lesssim \|B_1\|_{L^{3.3}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{W^{1,1.5714285714285712}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{W^{1,1.5714285714285712}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.9411764705882353}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{H^{1}}\|D_2\|_{H^{1}}\|v_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 19}
+\begin{align*}
+&\|\partial^{(0,0,1)}D_2B_3v_2\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{3.3}}\|\partial^{(0,0,1)}D_2\|_{L^{1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.3, 5.5))} \\
+&\lesssim \|B_3\|_{L^{3.3}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{W^{1,1.5714285714285712}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{W^{1,1.5714285714285712}}\|D_2\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.9411764705882353}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{H^{1}}\|D_2\|_{H^{1}}\|v_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 20}
+\begin{align*}
+&\|\partial^{(1,0,0)}D_3B_1v_3\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|\partial^{(1,0,0)}D_3\|_{L^{1.8333333333333333}}\|v_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 5.5, 3.66667))} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{W^{1,1.6500000000000006}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{W^{1,1.6500000000000006}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{H^{1}}\|D_3\|_{H^{1}}\|v_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 21}
+\begin{align*}
+&\|\partial^{(0,1,0)}D_3B_2v_3\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|\partial^{(0,1,0)}D_3\|_{L^{1.8333333333333333}}\|v_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 5.5, 3.66667))} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.8333333333333333}}\|v_3\|_{W^{1,1.6500000000000006}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{H^{1}}\|D_3\|_{H^{1}}\|v_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 22}
+\begin{align*}
+&\|\partial^{(1,0,0)}C_2B_2w_1\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{4.125}}\|\partial^{(1,0,0)}C_2\|_{L^{1.9411764705882353}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 4.125, 4.125))} \\
+&\lesssim \|B_2\|_{L^{4.125}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{L^{4.125}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{W^{1,1.736842105263158}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{H^{1}}\|C_2\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 23}
+\begin{align*}
+&\|\partial^{(1,0,0)}C_3B_3w_1\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{3.6666666666666665}}\|\partial^{(1,0,0)}C_3\|_{L^{1.9411764705882353}}\|w_1\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.66667, 4.71429))} \\
+&\lesssim \|B_3\|_{L^{3.6666666666666665}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_1\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{W^{1,1.6500000000000001}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_1\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{W^{1,1.6500000000000001}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_1\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{H^{1}}\|C_3\|_{H^{1}}\|w_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 24}
+\begin{align*}
+&\|\partial^{(0,1,0)}C_1B_1w_2\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|\partial^{(0,1,0)}C_1\|_{L^{1.8333333333333333}}\|w_2\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 3.66667, 5.5))} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_2\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_2\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_2\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{H^{1}}\|C_1\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 25}
+\begin{align*}
+&\|\partial^{(0,1,0)}C_3B_3w_2\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{4.125}}\|\partial^{(0,1,0)}C_3\|_{L^{1.9411764705882353}}\|w_2\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 4.125, 4.125))} \\
+&\lesssim \|B_3\|_{L^{4.125}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_2\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{L^{4.125}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{W^{1,1.736842105263158}}\|C_3\|_{W^{1,1.9411764705882353}}\|w_2\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{H^{1}}\|C_3\|_{H^{1}}\|w_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 26}
+\begin{align*}
+&\|\partial^{(0,0,1)}C_1B_1w_3\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|\partial^{(0,0,1)}C_1\|_{L^{1.8333333333333333}}\|w_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 5.5, 3.66667))} \\
+&\lesssim \|B_1\|_{L^{5.5}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{W^{1,1.9411764705882353}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_3\|_{L^{3.6666666666666687}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{W^{1,1.9411764705882353}}\|C_1\|_{W^{1,1.8333333333333333}}\|w_3\|_{W^{1,1.6500000000000006}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{H^{1}}\|C_1\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 27}
+\begin{align*}
+&\|\partial^{(0,0,1)}C_2B_2w_3\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{3.3}}\|\partial^{(0,0,1)}C_2\|_{L^{1.9411764705882353}}\|w_3\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.3, 5.5))} \\
+&\lesssim \|B_2\|_{L^{3.3}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_3\|_{L^{5.500000000000003}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{L^{3.3}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_3\|_{W^{1,1.9411764705882353}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{W^{1,1.5714285714285712}}\|C_2\|_{W^{1,1.9411764705882353}}\|w_3\|_{W^{1,1.9411764705882353}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{H^{1}}\|C_2\|_{H^{1}}\|w_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 28}
+\begin{align*}
+&\|\partial^{(1,0,0)}D_2B_2v_1\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|\partial^{(1,0,0)}D_2\|_{L^{1.8333333333333333}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 4.71429, 4.125))} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|D_2\|_{W^{1,1.8333333333333333}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{L^{4.714285714285714}}\|D_2\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{W^{1,1.8333333333333333}}\|D_2\|_{W^{1,1.8333333333333333}}\|v_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{H^{1}}\|D_2\|_{H^{1}}\|v_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 29}
+\begin{align*}
+&\|\partial^{(1,0,0)}D_3B_3v_1\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{5.5}}\|\partial^{(1,0,0)}D_3\|_{L^{1.736842105263158}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.73684, 5.5, 4.125))} \\
+&\lesssim \|B_3\|_{L^{5.5}}\|D_3\|_{W^{1,1.736842105263158}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.736842105263158}}\|v_1\|_{L^{4.125}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.736842105263158}}\|v_1\|_{W^{1,1.736842105263158}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{H^{1}}\|D_3\|_{H^{1}}\|v_1\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 30}
+\begin{align*}
+&\|\partial^{(0,1,0)}D_1B_1v_2\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|\partial^{(0,1,0)}D_1\|_{L^{1.8333333333333333}}\|v_2\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.83333, 3.66667, 5.5))} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_2\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_2\|_{L^{5.500000000000001}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|D_1\|_{W^{1,1.8333333333333333}}\|v_2\|_{W^{1,1.9411764705882357}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{H^{1}}\|D_1\|_{H^{1}}\|v_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 31}
+\begin{align*}
+&\|\partial^{(0,1,0)}D_3B_3v_2\|_{L^{1}} \\
+&\lesssim \|B_3\|_{L^{5.5}}\|\partial^{(0,1,0)}D_3\|_{L^{1.9411764705882353}}\|v_2\|_{L^{3.3000000000000007}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 5.5, 3.3))} \\
+&\lesssim \|B_3\|_{L^{5.5}}\|D_3\|_{W^{1,1.9411764705882353}}\|v_2\|_{L^{3.3000000000000007}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_3\|_{L^{5.5}}\|D_3\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.5714285714285716}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_3\|_{W^{1,1.9411764705882353}}\|D_3\|_{W^{1,1.9411764705882353}}\|v_2\|_{W^{1,1.5714285714285716}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_3\|_{H^{1}}\|D_3\|_{H^{1}}\|v_2\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 32}
+\begin{align*}
+&\|\partial^{(0,0,1)}D_1B_1v_3\|_{L^{1}} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|\partial^{(0,0,1)}D_1\|_{L^{1.9411764705882353}}\|v_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.94118, 3.66667, 4.71429))} \\
+&\lesssim \|B_1\|_{L^{3.6666666666666665}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_3\|_{L^{4.714285714285715}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_1\|_{W^{1,1.6500000000000001}}\|D_1\|_{W^{1,1.9411764705882353}}\|v_3\|_{W^{1,1.8333333333333335}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_1\|_{H^{1}}\|D_1\|_{H^{1}}\|v_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\subsection*{Proof for term 33}
+\begin{align*}
+&\|\partial^{(0,0,1)}D_2B_2v_3\|_{L^{1}} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|\partial^{(0,0,1)}D_2\|_{L^{1.65}}\|v_3\|_{L^{4.714285714285716}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply Holder to term 1 with exponents (1.65, 5.5, 4.71429))} \\
+&\lesssim \|B_2\|_{L^{5.5}}\|D_2\|_{W^{1,1.65}}\|v_3\|_{L^{4.714285714285716}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Bound seminorms by the corresponding norms)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|D_2\|_{W^{1,1.65}}\|v_3\|_{L^{4.714285714285716}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 1)} \\
+&\lesssim \|B_2\|_{W^{1,1.9411764705882353}}\|D_2\|_{W^{1,1.65}}\|v_3\|_{W^{1,1.8333333333333337}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Apply embedding to term 1, factor 3)} \\
+&\lesssim \|B_2\|_{H^{1}}\|D_2\|_{H^{1}}\|v_3\|_{H^{1}} \quad\parbox[t]{0.32\textwidth}{\raggedright\tiny(Rewrite the terminal bound in target norm form)}
+\end{align*}
+\noindent Combining the above, we have
+\begin{align*}
+&\|u_1\partial^{(1,0,0)}v_1w_1\|_{L^{1}} \\
+&\quad + \|u_2\partial^{(0,1,0)}v_1w_1\|_{L^{1}} \\
+&\quad + \|u_3\partial^{(0,0,1)}v_1w_1\|_{L^{1}} \\
+&\quad + \|u_1\partial^{(1,0,0)}v_2w_2\|_{L^{1}} \\
+&\quad + \|u_2\partial^{(0,1,0)}v_2w_2\|_{L^{1}} \\
+&\quad + \|u_3\partial^{(0,0,1)}v_2w_2\|_{L^{1}} \\
+&\quad + \|u_1\partial^{(1,0,0)}v_3w_3\|_{L^{1}} \\
+&\quad + \|u_2\partial^{(0,1,0)}v_3w_3\|_{L^{1}} \\
+&\quad + \|u_3\partial^{(0,0,1)}v_3w_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}C_1B_2w_1\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}C_1B_3w_1\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}C_2B_1w_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}C_2B_3w_2\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}C_3B_1w_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}C_3B_2w_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}D_1B_2v_1\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}D_1B_3v_1\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}D_2B_1v_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}D_2B_3v_2\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}D_3B_1v_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}D_3B_2v_3\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}C_2B_2w_1\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}C_3B_3w_1\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}C_1B_1w_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}C_3B_3w_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}C_1B_1w_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}C_2B_2w_3\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}D_2B_2v_1\|_{L^{1}} \\
+&\quad + \|\partial^{(1,0,0)}D_3B_3v_1\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}D_1B_1v_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,1,0)}D_3B_3v_2\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}D_1B_1v_3\|_{L^{1}} \\
+&\quad + \|\partial^{(0,0,1)}D_2B_2v_3\|_{L^{1}} \\
+&\lesssim \|u_1\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|u_2\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|u_3\|_{H^{1}}\|v_1\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|u_1\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|u_2\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|u_3\|_{H^{1}}\|v_2\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|u_1\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|u_2\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|u_3\|_{H^{1}}\|v_3\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|C_1\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|C_1\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|C_2\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|C_2\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|C_3\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|C_3\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|D_1\|_{H^{1}}\|v_1\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|D_1\|_{H^{1}}\|v_1\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|D_2\|_{H^{1}}\|v_2\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|D_2\|_{H^{1}}\|v_2\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|D_3\|_{H^{1}}\|v_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|D_3\|_{H^{1}}\|v_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|C_2\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|C_3\|_{H^{1}}\|w_1\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|C_1\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|C_3\|_{H^{1}}\|w_2\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|C_1\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|C_2\|_{H^{1}}\|w_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|D_2\|_{H^{1}}\|v_1\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|D_3\|_{H^{1}}\|v_1\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|D_1\|_{H^{1}}\|v_2\|_{H^{1}} \\
+&\quad + \|B_3\|_{H^{1}}\|D_3\|_{H^{1}}\|v_2\|_{H^{1}} \\
+&\quad + \|B_1\|_{H^{1}}\|D_1\|_{H^{1}}\|v_3\|_{H^{1}} \\
+&\quad + \|B_2\|_{H^{1}}\|D_2\|_{H^{1}}\|v_3\|_{H^{1}} \\
+\end{align*}
+\end{document}
